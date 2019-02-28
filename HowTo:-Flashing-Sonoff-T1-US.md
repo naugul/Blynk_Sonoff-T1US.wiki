@@ -1,6 +1,6 @@
 Welcome to the Blynk_Sonoff-T1US wiki!
 
-First, and without formatting, borrowed from:
+First, and without formatting, borrowed from > https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-T1-UK,-EU,-and-US> :
 
 The jump-wire method to enter the flash mode:
 Jump the wire as attached picture.
